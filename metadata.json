@@ -1,0 +1,6 @@
+{
+  "name": "Remix Remix Continuous Soil Fertility Monitor",
+  "description": "Educational smart agriculture website and interactive soil fertility monitoring dashboard demonstrating moisture, temperature, pH, and NPK sensor readings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

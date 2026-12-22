@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#14452F">
+  <title>Continuous Soil Fertility Monitor for Sustainable Agriculture</title>
+  <meta name="description" content="Smart Soil Monitoring for a Sustainable Future. A beginner-friendly engineering project showcasing continuous soil fertility monitoring and an interactive sample dashboard.">
+  <meta property="og:title" content="Continuous Soil Fertility Monitor for Sustainable Agriculture">
+  <meta property="og:description" content="Smart Soil Monitoring for a Sustainable Future. Explore working principles, monitored soil parameters, benefits, applications, and an interactive demonstration dashboard.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Plus Jakarta Sans (headings), DM Sans (body), IBM Plex Mono (sensor readouts) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#home" class="skip-link">Skip to main content</a>
+
+  <!-- =====================================================================
+       NAVIGATION BAR
+       Contains the project wordmark, all 8 required section links, and
+       a responsive menu toggle button for tablets and phones.
+       ===================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="nav-container">
+      <a href="#home" class="brand-link" aria-label="SoilSense Home">
+        SoilSense
+      </a>
+
+      <!-- Mobile menu toggle button -->
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#introduction" class="nav-link">Introduction</a>
+        <a href="#working-principle" class="nav-link">Working Principle</a>
+        <a href="#parameters" class="nav-link">Parameters</a>
+        <a href="#dashboard" class="nav-link">Monitoring Dashboard</a>
+        <a href="#benefits" class="nav-link">Benefits</a>
+        <a href="#applications" class="nav-link">Applications</a>
+        <a href="#conclusion" class="nav-link">Conclusion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================================================================
+         SECTION 1: HOME / HERO
+         Displays the project title, tagline, background farm photo,
+         and the "Explore Project" call-to-action button.
+         =================================================================== -->
+    <section id="home" class="hero-section">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="./src/assets/images/hero_smart_farm_1797898550092.jpg"
+          alt="Lush green farmland rows under morning sunlight"
+          class="hero-bg-image"
+          referrerpolicy="no-referrer"
+        >
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-kicker">First-Year Engineering Project · Sustainable Agriculture</p>
+        <h1 class="hero-title">Continuous Soil Fertility Monitor for Sustainable Agriculture</h1>
+        <p class="hero-tagline">Smart Soil Monitoring for a Sustainable Future.</p>
+        <p class="hero-summary">
+          A practical sensor-based approach to tracking soil moisture, temperature, pH,
+          and essential NPK nutrients so farmers can grow healthier crops while saving
+          water and protecting the land.
+        </p>
+        <div class="hero-actions">
+          <a href="#introduction" class="btn btn-primary">Explore Project</a>
+          <a href="#dashboard" class="btn btn-secondary-light">View Sample Dashboard</a>
+        </div>
+
+        <!-- Quick overview metrics row below the hero text -->
+        <div class="hero-strip" aria-label="Project scope summary">
+          <div class="hero-strip-item">
+            <span class="strip-value">6</span>
+            <span class="strip-label">Core soil parameters</span>
+          </div>
+          <div class="hero-strip-item">
+            <span class="strip-value">5 Steps</span>
+            <span class="strip-label">Sensor-to-farmer workflow</span>
+          </div>
+          <div class="hero-strip-item">
+            <span class="strip-value">24/7</span>
+            <span class="strip-label">Continuous monitoring concept</span>
+          </div>
+          <div class="hero-strip-item">
+            <span class="strip-value">Demo</span>
+            <span class="strip-label">Interactive sample dashboard</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 2: INTRODUCTION
+         Explains soil fertility, its importance, why continuous monitoring
+         matters, and how technology assists farmers.
+         =================================================================== -->
+    <section id="introduction" class="section">
+      <div class="container">
+        <div class="split-layout">
+          <div class="split-text">
+            <p class="section-kicker">01. Introduction</p>
+            <h2 class="section-title">Understanding Soil Fertility &amp; Smart Monitoring</h2>
+            <p class="section-lead">
+              Healthy soil is the foundation of every successful harvest. Before deciding
+              how much water or fertilizer to apply, farmers need clear information about
+              what is happening beneath the surface.
+            </p>
+
+            <div class="intro-points">
+              <article class="intro-item">
+                <h3>What is soil fertility?</h3>
+                <p>
+                  Soil fertility is the natural ability of soil to supply plants with the
+                  water, air, and essential nutrients—such as Nitrogen, Phosphorus, and
+                  Potassium—needed for steady growth and high-quality produce.
+                </p>
+              </article>
+
+              <article class="intro-item">
+                <h3>Importance in agriculture</h3>
+                <p>
+                  Fertile soil supports strong root development, better resistance to plant
+                  stress, and higher crop yields. Balanced soil chemistry also keeps food
+                  nutritious and helps farmland stay productive season after season.
+                </p>
+              </article>
+
+              <article class="intro-item">
+                <h3>Why continuous monitoring is necessary</h3>
+                <p>
+                  Soil conditions change throughout the day due to irrigation, rainfall,
+                  sunlight, and crop uptake. Traditional one-time lab tests only show a
+                  snapshot, whereas continuous monitoring reveals shortages early before
+                  crops suffer damage.
+                </p>
+              </article>
+
+              <article class="intro-item">
+                <h3>How technology helps farmers</h3>
+                <p>
+                  Low-cost soil sensors, microcontrollers, and clear digital dashboards
+                  turn raw underground measurements into easy-to-read advice. Farmers can
+                  irrigate on time, avoid wasting fertilizer, and cut daily guesswork.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="split-media">
+            <figure class="media-frame">
+              <img
+                src="./src/assets/images/intro_healthy_crops_1797898548753.jpg"
+                alt="Healthy young green seedling sprouting from dark fertile agricultural soil"
+                class="cover-image"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <figcaption class="media-caption">
+                Balanced moisture, temperature, pH, and mineral nutrients allow young seedlings
+                to establish strong roots quickly.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 3: WORKING PRINCIPLE
+         Includes an interactive block diagram and 5-step explanation
+         alongside a realistic multi-probe soil sensor image.
+         =================================================================== -->
+    <section id="working-principle" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">02. Working Principle</p>
+          <h2 class="section-title">How the Monitoring System Works</h2>
+          <p class="section-lead">
+            The system follows a simple five-stage pipeline from underground sensing to
+            practical farm action. Click any block in the diagram to highlight its role.
+          </p>
+        </div>
+
+        <!-- Interactive Block Diagram -->
+        <div class="block-diagram-wrapper" aria-label="System block diagram">
+          <div class="block-diagram" role="tablist" aria-label="Working principle stages">
+            <button type="button" class="diagram-node active" role="tab" aria-selected="true" data-step="0">
+              <span class="node-index">01</span>
+              <span class="node-title">Soil Sensors</span>
+            </button>
+            <span class="diagram-arrow" aria-hidden="true">→</span>
+            <button type="button" class="diagram-node" role="tab" aria-selected="false" data-step="1">
+              <span class="node-index">02</span>
+              <span class="node-title">Microcontroller</span>
+            </button>
+            <span class="diagram-arrow" aria-hidden="true">→</span>
+            <button type="button" class="diagram-node" role="tab" aria-selected="false" data-step="2">
+              <span class="node-index">03</span>
+              <span class="node-title">Data Processing</span>
+            </button>
+            <span class="diagram-arrow" aria-hidden="true">→</span>
+            <button type="button" class="diagram-node" role="tab" aria-selected="false" data-step="3">
+              <span class="node-index">04</span>
+              <span class="node-title">Monitoring Dashboard</span>
+            </button>
+            <span class="diagram-arrow" aria-hidden="true">→</span>
+            <button type="button" class="diagram-node" role="tab" aria-selected="false" data-step="4">
+              <span class="node-index">05</span>
+              <span class="node-title">Farmer</span>
+            </button>
+          </div>
+
+          <div class="diagram-detail" id="diagramDetail" role="tabpanel" aria-live="polite">
+            <h3 id="diagramDetailTitle">Step 1: Soil Sensors</h3>
+            <p id="diagramDetailText">
+              Stainless steel sensor probes are inserted directly into the root zone of the crop.
+              They sense physical and chemical soil conditions such as moisture, temperature, pH,
+              and NPK nutrient availability without disturbing the surrounding plants.
+            </p>
+          </div>
+        </div>
+
+        <!-- Step-by-Step List + Hardware Sensor Photo -->
+        <div class="split-layout principle-split">
+          <div class="steps-list">
+            <article class="step-card" data-step-card="0">
+              <span class="step-num">1</span>
+              <div class="step-body">
+                <h3>Sensors are placed in agricultural soil</h3>
+                <p>
+                  Integrated multi-probe sensors are installed at root depth across the field
+                  where plant absorption takes place.
+                </p>
+              </div>
+            </article>
+
+            <article class="step-card" data-step-card="1">
+              <span class="step-num">2</span>
+              <div class="step-body">
+                <h3>Sensors measure soil moisture, temperature and pH</h3>
+                <p>
+                  Electrical signals inside the probes capture real-time values for water
+                  content, soil warmth, acidity/alkalinity, and primary nutrient levels.
+                </p>
+              </div>
+            </article>
+
+            <article class="step-card" data-step-card="2">
+              <span class="step-num">3</span>
+              <div class="step-body">
+                <h3>A microcontroller collects the readings</h3>
+                <p>
+                  A compact microcontroller (such as an Arduino or ESP32) reads the sensor
+                  signals, converts raw voltages into readable units, and checks basic ranges.
+                </p>
+              </div>
+            </article>
+
+            <article class="step-card" data-step-card="3">
+              <span class="step-num">4</span>
+              <div class="step-body">
+                <h3>Data is transferred to a monitoring dashboard</h3>
+                <p>
+                  Processed values are sent to a clean web dashboard showing cards, charts,
+                  and simple status labels such as Good, Fair, Low, or High.
+                </p>
+              </div>
+            </article>
+
+            <article class="step-card" data-step-card="4">
+              <span class="step-num">5</span>
+              <div class="step-body">
+                <h3>Farmers analyse the readings and take suitable action</h3>
+                <p>
+                  Using clear visual guidance, farmers schedule irrigation, adjust soil pH,
+                  or apply exact fertilizer doses only where crops need support.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="split-media">
+            <figure class="media-frame">
+              <img
+                src="./src/assets/images/sensor_soil_probe_1797898551763.jpg"
+                alt="Multi-prong stainless steel soil sensor probe inserted vertically into dark moist farm soil"
+                class="cover-image"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <figcaption class="media-caption">
+                Multi-parameter soil probe placed near the root zone to measure moisture,
+                temperature, pH, and NPK levels together.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 4: PARAMETERS MONITORED
+         Six clean cards covering Moisture, Temperature, pH, N, P, and K.
+         =================================================================== -->
+    <section id="parameters" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">03. Parameters Monitored</p>
+          <h2 class="section-title">Six Key Indicators of Soil Health</h2>
+          <p class="section-lead">
+            Monitoring both physical conditions and macronutrients gives a complete picture
+            of whether a field is ready to support strong, sustainable plant growth.
+          </p>
+        </div>
+
+        <div class="parameters-grid">
+          <!-- Soil Moisture -->
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+            <h3>Soil Moisture</h3>
+            <p class="card-range">Typical optimal range: 40% – 60%</p>
+            <p>
+              Shows how much water is stored between soil particles for roots to absorb.
+              Too little causes wilting; too much suffocates roots and wastes irrigation water.
+            </p>
+          </article>
+
+          <!-- Soil Temperature -->
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path>
+              </svg>
+            </div>
+            <h3>Soil Temperature</h3>
+            <p class="card-range">Typical optimal range: 20°C – 30°C</p>
+            <p>
+              Controls seed germination speed, root growth, and helpful soil microbes.
+              Tracking soil warmth helps farmers pick the right sowing window for each crop.
+            </p>
+          </article>
+
+          <!-- Soil pH -->
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3h6"></path>
+                <path d="M10 3v6.5L5.5 18a2 2 0 0 0 1.75 3h9.5a2 2 0 0 0 1.75-3L14 9.5V3"></path>
+                <path d="M7.5 15h9"></path>
+              </svg>
+            </div>
+            <h3>Soil pH</h3>
+            <p class="card-range">Typical optimal range: 6.0 – 7.5 pH</p>
+            <p>
+              Measures acidity or alkalinity on a scale of 0 to 14. Most crops absorb
+              nutrients best near neutral pH; extreme acidity or alkalinity locks minerals away.
+            </p>
+          </article>
+
+          <!-- Nitrogen (N) -->
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <span class="symbol-icon">N</span>
+            </div>
+            <h3>Nitrogen (N)</h3>
+            <p class="card-range">Typical optimal range: 40 – 65 mg/kg</p>
+            <p>
+              Essential for chlorophyll, green foliage, and healthy stem growth. Low
+              nitrogen turns leaves pale yellow, while excess nitrogen pollutes groundwater.
+            </p>
+          </article>
+
+          <!-- Phosphorus (P) -->
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <span class="symbol-icon">P</span>
+            </div>
+            <h3>Phosphorus (P)</h3>
+            <p class="card-range">Typical optimal range: 20 – 40 mg/kg</p>
+            <p>
+              Powers root development, energy transfer inside plants, flowering, and seed
+              formation. Balanced phosphorus helps young crops establish quickly after planting.
+            </p>
+          </article>
+
+          <!-- Potassium (K) -->
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">
+              <span class="symbol-icon">K</span>
+            </div>
+            <h3>Potassium (K)</h3>
+            <p class="card-range">Typical optimal range: 35 – 60 mg/kg</p>
+            <p>
+              Regulates water movement, strengthens plant stems, improves disease resistance,
+              and boosts the overall size, taste, and shelf life of harvested crops.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 5: MONITORING DASHBOARD (PDF-Inspired Clean Layout)
+         Displays the 6 required demonstration readings, charts, pH bar,
+         moisture gauge, field map card, and working Refresh Readings button.
+         =================================================================== -->
+    <section id="dashboard" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">04. Monitoring Dashboard</p>
+          <h2 class="section-title">Interactive Soil Sensor Dashboard</h2>
+          <p class="section-lead">
+            <strong>Demonstration Values Only:</strong> All numbers and charts below are
+            simulated sample readings for learning and presentation purposes, not live
+            hardware sensor data.
+          </p>
+        </div>
+
+        <!-- Main Dashboard Frame inspired by clean green-and-white sensor dashboards -->
+        <div class="dashboard-shell">
+          <!-- Thin vertical forest-green accent rail with working quick-jump buttons -->
+          <aside class="dash-rail" aria-label="Dashboard quick navigation">
+            <button type="button" class="rail-mark" data-dash-jump="kpiSection" title="Back to top of dashboard">S</button>
+            <div class="rail-icons">
+              <button type="button" class="rail-item rail-active" data-dash-jump="kpiSection" title="KPI Overview" aria-label="Jump to KPI Overview">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect></svg>
+              </button>
+              <button type="button" class="rail-item" data-dash-jump="chartsSection" title="Moisture &amp; NPK Charts" aria-label="Jump to Moisture and NPK Charts">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>
+              </button>
+              <button type="button" class="rail-item" data-dash-jump="fieldInfoSection" title="Field Plot Info" aria-label="Jump to Field Plot Info">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon><line x1="9" y1="3" x2="9" y2="18"></line><line x1="15" y1="6" x2="15" y2="21"></line></svg>
+              </button>
+            </div>
+          </aside>
+
+          <div class="dash-workspace">
+            <!-- Dashboard Top Toolbar -->
+            <div class="dash-toolbar" id="kpiSection">
+              <div class="dash-heading-group">
+                <h3 class="dash-title" id="dashPlotTitle">Field Plot A · Demonstration Node #001</h3>
+                <p class="dash-meta" id="dashTimestamp">Sample dataset · Default baseline values loaded</p>
+              </div>
+
+              <div class="dash-controls">
+                <button type="button" class="btn btn-outline btn-sm" id="downloadCsvBtn">
+                  Download CSV
+                </button>
+                <button type="button" class="btn btn-outline btn-sm" id="resetBtn">
+                  Reset Defaults
+                </button>
+                <button type="button" class="btn btn-primary btn-sm" id="refreshBtn">
+                  Refresh Readings
+                </button>
+              </div>
+            </div>
+
+            <!-- Interactive Simulation Controls: Scenario Presets + Live Sliders -->
+            <div class="sim-controls-panel" aria-label="Interactive soil reading simulator">
+              <div class="sim-header">
+                <div>
+                  <h4 class="sim-title">Interactive Soil Simulator</h4>
+                  <p class="sim-subtitle">Drag any slider or pick a field scenario to update all cards, gauges, charts, and advice live.</p>
+                </div>
+                <div class="preset-buttons" role="group" aria-label="Quick field scenarios">
+                  <button type="button" class="preset-btn active" data-scenario="optimal">Optimal Soil</button>
+                  <button type="button" class="preset-btn" data-scenario="drought">Dry Soil</button>
+                  <button type="button" class="preset-btn" data-scenario="low-nitrogen">Low Nitrogen</button>
+                  <button type="button" class="preset-btn" data-scenario="acidic">Acidic pH</button>
+                </div>
+              </div>
+
+              <div class="sliders-grid">
+                <label class="slider-control" for="sliderMoisture">
+                  <span class="slider-label-row">
+                    <span>Soil Moisture</span>
+                    <strong id="sliderValMoisture">45%</strong>
+                  </span>
+                  <input type="range" id="sliderMoisture" min="0" max="100" step="1" value="45">
+                </label>
+
+                <label class="slider-control" for="sliderTemp">
+                  <span class="slider-label-row">
+                    <span>Soil Temperature</span>
+                    <strong id="sliderValTemp">28°C</strong>
+                  </span>
+                  <input type="range" id="sliderTemp" min="10" max="45" step="1" value="28">
+                </label>
+
+                <label class="slider-control" for="sliderPh">
+                  <span class="slider-label-row">
+                    <span>Soil pH</span>
+                    <strong id="sliderValPh">6.8</strong>
+                  </span>
+                  <input type="range" id="sliderPh" min="4.0" max="9.0" step="0.1" value="6.8">
+                </label>
+
+                <label class="slider-control" for="sliderNitrogen">
+                  <span class="slider-label-row">
+                    <span>Nitrogen (N)</span>
+                    <strong id="sliderValNitrogen">50 mg/kg</strong>
+                  </span>
+                  <input type="range" id="sliderNitrogen" min="0" max="80" step="1" value="50">
+                </label>
+
+                <label class="slider-control" for="sliderPhosphorus">
+                  <span class="slider-label-row">
+                    <span>Phosphorus (P)</span>
+                    <strong id="sliderValPhosphorus">25 mg/kg</strong>
+                  </span>
+                  <input type="range" id="sliderPhosphorus" min="0" max="55" step="1" value="25">
+                </label>
+
+                <label class="slider-control" for="sliderPotassium">
+                  <span class="slider-label-row">
+                    <span>Potassium (K)</span>
+                    <strong id="sliderValPotassium">40 mg/kg</strong>
+                  </span>
+                  <input type="range" id="sliderPotassium" min="0" max="75" step="1" value="40">
+                </label>
+              </div>
+            </div>
+
+            <!-- Main 2-column Dashboard Grid: Metrics + Charts (left) & Field Plot Info (right) -->
+            <div class="dash-grid">
+              <div class="dash-main-col">
+
+                <!-- 6 Metric KPI Cards -->
+                <div class="kpi-grid" aria-live="polite">
+                  <!-- Soil Moisture -->
+                  <article class="kpi-card" data-metric="moisture">
+                    <div class="kpi-top">
+                      <span class="kpi-name">Soil Moisture</span>
+                      <span class="kpi-unit">%</span>
+                    </div>
+                    <div class="kpi-value" id="valMoisture">45%</div>
+                    <div class="kpi-bar-track" aria-hidden="true">
+                      <div class="kpi-bar-fill" id="barMoisture"></div>
+                    </div>
+                    <div class="kpi-footer">
+                      <span class="kpi-status status-good" id="statusMoisture">Good</span>
+                      <span class="kpi-optimal">Optimal: 40–60%</span>
+                    </div>
+                  </article>
+
+                  <!-- Soil Temperature -->
+                  <article class="kpi-card" data-metric="temperature">
+                    <div class="kpi-top">
+                      <span class="kpi-name">Soil Temperature</span>
+                      <span class="kpi-unit">°C</span>
+                    </div>
+                    <div class="kpi-value" id="valTemp">28°C</div>
+                    <div class="kpi-bar-track" aria-hidden="true">
+                      <div class="kpi-bar-fill" id="barTemp"></div>
+                    </div>
+                    <div class="kpi-footer">
+                      <span class="kpi-status status-good" id="statusTemp">Good</span>
+                      <span class="kpi-optimal">Optimal: 20–30°C</span>
+                    </div>
+                  </article>
+
+                  <!-- Soil pH -->
+                  <article class="kpi-card" data-metric="ph">
+                    <div class="kpi-top">
+                      <span class="kpi-name">Soil pH</span>
+                      <span class="kpi-unit">pH</span>
+                    </div>
+                    <div class="kpi-value" id="valPh">6.8</div>
+                    <div class="kpi-bar-track" aria-hidden="true">
+                      <div class="kpi-bar-fill" id="barPh"></div>
+                    </div>
+                    <div class="kpi-footer">
+                      <span class="kpi-status status-good" id="statusPh">Good</span>
+                      <span class="kpi-optimal">Optimal: 6.0–7.5</span>
+                    </div>
+                  </article>
+
+                  <!-- Nitrogen (N) -->
+                  <article class="kpi-card" data-metric="nitrogen">
+                    <div class="kpi-top">
+                      <span class="kpi-name">Nitrogen (N)</span>
+                      <span class="kpi-unit">mg/kg</span>
+                    </div>
+                    <div class="kpi-value" id="valNitrogen">50 <small>mg/kg</small></div>
+                    <div class="kpi-bar-track" aria-hidden="true">
+                      <div class="kpi-bar-fill" id="barNitrogen"></div>
+                    </div>
+                    <div class="kpi-footer">
+                      <span class="kpi-status status-good" id="statusNitrogen">Good</span>
+                      <span class="kpi-optimal">Optimal: 40–65</span>
+                    </div>
+                  </article>
+
+                  <!-- Phosphorus (P) -->
+                  <article class="kpi-card" data-metric="phosphorus">
+                    <div class="kpi-top">
+                      <span class="kpi-name">Phosphorus (P)</span>
+                      <span class="kpi-unit">mg/kg</span>
+                    </div>
+                    <div class="kpi-value" id="valPhosphorus">25 <small>mg/kg</small></div>
+                    <div class="kpi-bar-track" aria-hidden="true">
+                      <div class="kpi-bar-fill" id="barPhosphorus"></div>
+                    </div>
+                    <div class="kpi-footer">
+                      <span class="kpi-status status-good" id="statusPhosphorus">Good</span>
+                      <span class="kpi-optimal">Optimal: 20–40</span>
+                    </div>
+                  </article>
+
+                  <!-- Potassium (K) -->
+                  <article class="kpi-card" data-metric="potassium">
+                    <div class="kpi-top">
+                      <span class="kpi-name">Potassium (K)</span>
+                      <span class="kpi-unit">mg/kg</span>
+                    </div>
+                    <div class="kpi-value" id="valPotassium">40 <small>mg/kg</small></div>
+                    <div class="kpi-bar-track" aria-hidden="true">
+                      <div class="kpi-bar-fill" id="barPotassium"></div>
+                    </div>
+                    <div class="kpi-footer">
+                      <span class="kpi-status status-good" id="statusPotassium">Good</span>
+                      <span class="kpi-optimal">Optimal: 35–60</span>
+                    </div>
+                  </article>
+                </div>
+
+                <!-- Charts Row: Moisture Gauge + NPK Bar Chart -->
+                <div class="charts-grid" id="chartsSection">
+                  <!-- Soil Moisture Gauge (inspired by PDF Page 4) -->
+                  <div class="chart-card">
+                    <div class="chart-header">
+                      <h4>Moisture Gauge</h4>
+                      <span class="chart-subtitle">Water content (%)</span>
+                    </div>
+                    <div class="gauge-wrap">
+                      <svg viewBox="0 0 220 132" class="gauge-svg" role="img" aria-label="Soil moisture semicircle gauge">
+                        <!-- Background track arc -->
+                        <path d="M 24 114 A 86 86 0 0 1 196 114" fill="none" stroke="#E2ECE5" stroke-width="18" stroke-linecap="round"></path>
+                        <!-- Dynamic progress arc -->
+                        <path id="moistureGaugeArc" d="M 24 114 A 86 86 0 0 1 196 114" fill="none" stroke="#2E7D4F" stroke-width="18" stroke-linecap="round" stroke-dasharray="270.18" stroke-dashoffset="148.6"></path>
+                        <text id="gaugePercentText" x="110" y="96" text-anchor="middle" class="gauge-value">45%</text>
+                        <text id="gaugeStatusText" x="110" y="118" text-anchor="middle" class="gauge-sub">Optimal moisture</text>
+                      </svg>
+                    </div>
+                    <div class="gauge-scale">
+                      <span>Dry (0%)</span>
+                      <span>Ideal (40–60%)</span>
+                      <span>Wet (100%)</span>
+                    </div>
+                  </div>
+
+                  <!-- NPK Nutrient Levels Bar Chart -->
+                  <div class="chart-card">
+                    <div class="chart-header">
+                      <h4>NPK Nutrient Balance</h4>
+                      <span class="chart-subtitle">Sample mg/kg levels</span>
+                    </div>
+                    <svg id="npkChart" viewBox="0 0 320 164" class="chart-svg" role="img" aria-label="Bar chart comparing Nitrogen, Phosphorus, and Potassium readings"></svg>
+                  </div>
+                </div>
+
+                <!-- Soil pH Spectrum Bar (inspired by PDF Page 4) -->
+                <div class="chart-card ph-card">
+                  <div class="chart-header">
+                    <h4>Soil pH Scale</h4>
+                    <span class="chart-subtitle" id="phSummaryText">pH 6.8 · Slightly acidic to neutral (ideal for most crops)</span>
+                  </div>
+                  <div class="ph-spectrum-wrap">
+                    <div class="ph-spectrum-bar" aria-hidden="true">
+                      <div class="ph-marker" id="phMarker" style="left: 56%;">
+                        <span class="ph-marker-value" id="phMarkerLabel">6.8</span>
+                      </div>
+                    </div>
+                    <div class="ph-ticks">
+                      <span>4.0 Acidic</span>
+                      <span>5.5</span>
+                      <span>6.5 Ideal</span>
+                      <span>7.5</span>
+                      <span>9.0 Alkaline</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Right Side Panel: Field Map & Sensor Info (inspired by PDF Page 1) -->
+              <aside class="dash-side-col" id="fieldInfoSection" aria-label="Sample field plot details">
+                <div class="side-card">
+                  <h4 class="side-card-title">Sensor Info · Demo Field</h4>
+
+                  <!-- Plot Selector Tabs -->
+                  <div class="plot-tabs" role="tablist" aria-label="Choose a demonstration crop plot">
+                    <button type="button" class="plot-tab active" role="tab" aria-selected="true" data-plot="A">Plot A</button>
+                    <button type="button" class="plot-tab" role="tab" aria-selected="false" data-plot="B">Plot B</button>
+                    <button type="button" class="plot-tab" role="tab" aria-selected="false" data-plot="C">Plot C</button>
+                  </div>
+
+                  <div class="field-map-box">
+                    <img
+                      id="fieldMapImg"
+                      src="./src/assets/images/plot_wheat_field_1797900011937.jpg"
+                      alt="Elevated view of Plot A wheat field in loam soil"
+                      class="field-map-img"
+                      referrerpolicy="no-referrer"
+                    >
+                    <span class="map-caption-bar" id="plotLabelBar">Plot A · Wheat Field</span>
+                  </div>
+
+                  <dl class="sensor-specs">
+                    <div class="spec-row">
+                      <dt>Mode</dt>
+                      <dd>Sample Demonstration</dd>
+                    </div>
+                    <div class="spec-row">
+                      <dt>Crop Type</dt>
+                      <dd id="specCrop">Wheat</dd>
+                    </div>
+                    <div class="spec-row">
+                      <dt>Sensor Node</dt>
+                      <dd id="specNode">SN-DEMO-001</dd>
+                    </div>
+                    <div class="spec-row">
+                      <dt>Soil Texture</dt>
+                      <dd id="specSoil">Loam Soil</dd>
+                    </div>
+                    <div class="spec-row">
+                      <dt>Probe Depth</dt>
+                      <dd>15 cm (Root Zone)</dd>
+                    </div>
+                    <div class="spec-row">
+                      <dt>Power Source</dt>
+                      <dd>Solar Panel + Battery</dd>
+                    </div>
+                  </dl>
+
+                  <!-- Advisory Note computed from current readings -->
+                  <div class="advisory-box" id="advisoryBox" aria-live="polite">
+                    <h5 class="advisory-title">Suggested Action</h5>
+                    <p id="advisoryText">
+                      All six demonstration parameters are within their optimal range.
+                      Maintain regular watering and monitor again after rainfall.
+                    </p>
+                  </div>
+                </div>
+              </aside>
+            </div>
+
+            <!-- 7-Day Sample Trend Chart -->
+            <div class="chart-card trend-card">
+              <div class="chart-header">
+                <h4>7-Day Demonstration Trend</h4>
+                <span class="chart-subtitle">Simulated Moisture (%) and Temperature (°C) variation</span>
+              </div>
+              <svg id="trendChart" viewBox="0 0 760 190" class="chart-svg trend-svg" role="img" aria-label="Line chart showing seven days of sample soil moisture and temperature readings"></svg>
+              <div class="trend-legend">
+                <span class="legend-item"><span class="legend-swatch swatch-moisture"></span>Soil Moisture (%)</span>
+                <span class="legend-item"><span class="legend-swatch swatch-temp"></span>Soil Temperature (°C)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 6: BENEFITS
+         Displays all 6 requested benefits with clean SVG icons.
+         =================================================================== -->
+    <section id="benefits" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">05. Benefits</p>
+          <h2 class="section-title">Why Smart Soil Monitoring Matters</h2>
+          <p class="section-lead">
+            Accurate soil data helps farmers balance high crop yields with responsible care
+            for water, soil microbes, and the wider environment.
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
+              </svg>
+            </div>
+            <h3>Saves water</h3>
+            <p>Irrigation runs only when root-zone moisture drops below target levels, preventing unnecessary runoff and over-watering.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+            </div>
+            <h3>Reduces unnecessary fertilizer usage</h3>
+            <p>Measuring NPK levels prevents blind over-application of chemicals, lowering farm input costs and protecting nearby streams.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                <polyline points="17 6 23 6 23 12"></polyline>
+              </svg>
+            </div>
+            <h3>Improves crop productivity</h3>
+            <p>When moisture, warmth, and nutrients stay balanced throughout every growth stage, crops grow more uniformly and produce higher yields.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Maintains soil health</h3>
+            <p>Preventing salinity buildup, waterlogging, and extreme pH shifts keeps beneficial earthworms and soil microbes thriving long term.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M3.6 9h16.8"></path>
+                <path d="M3.6 15h16.8"></path>
+                <path d="M12 3a14 14 0 0 0 0 18"></path>
+                <path d="M12 3a14 14 0 0 1 0 18"></path>
+              </svg>
+            </div>
+            <h3>Supports sustainable agriculture</h3>
+            <p>Responsible use of freshwater and nutrients helps farmland remain fertile for future generations while reducing environmental impact.</p>
+          </article>
+
+          <article class="benefit-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+              </svg>
+            </div>
+            <h3>Helps farmers make better decisions</h3>
+            <p>Simple dashboards replace guesswork with reliable evidence, making it easier to plan sowing, irrigation, and fertilization schedules.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 7: APPLICATIONS
+         Covers all 5 requested applications alongside greenhouse imagery.
+         =================================================================== -->
+    <section id="applications" class="section section-tinted">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">06. Applications</p>
+          <h2 class="section-title">Real-World Uses in Modern Agriculture</h2>
+          <p class="section-lead">
+            From small family farms to automated greenhouses and university research plots,
+            continuous soil sensing adapts to many growing environments.
+          </p>
+        </div>
+
+        <div class="split-layout apps-split">
+          <div class="split-media">
+            <figure class="media-frame">
+              <img
+                src="./src/assets/images/app_greenhouse_smart_1797898552046.jpg"
+                alt="Bright modern glass greenhouse with raised vegetable beds and drip irrigation lines"
+                class="cover-image"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              >
+              <figcaption class="media-caption">
+                In modern greenhouses, sensor feedback directly guides drip irrigation and
+                nutrient delivery to keep conditions steady year-round.
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="apps-list">
+            <article class="app-row">
+              <h3>Smart farming</h3>
+              <p>
+                Connects field sensors to easy mobile or web dashboards so growers can check
+                soil health remotely without manually sampling every corner of a farm.
+              </p>
+            </article>
+
+            <article class="app-row">
+              <h3>Greenhouses</h3>
+              <p>
+                Maintains carefully controlled moisture, root temperature, and pH inside
+                enclosed growing spaces for delicate vegetables, herbs, and flowers.
+              </p>
+            </article>
+
+            <article class="app-row">
+              <h3>Agricultural research</h3>
+              <p>
+                Helps students, scientists, and agronomy labs collect consistent soil records
+                when comparing fertilizers, seed varieties, or organic farming practices.
+              </p>
+            </article>
+
+            <article class="app-row">
+              <h3>Precision agriculture</h3>
+              <p>
+                Divides large fields into zones—and pairs with tools like solar soil-sampling
+                rovers—so water and nutrients are applied only to plots that actually need them.
+              </p>
+            </article>
+
+            <article class="app-row">
+              <h3>Sustainable crop management</h3>
+              <p>
+                Tracks soil health across multiple crop rotations to catch nutrient depletion
+                early and protect soil fertility over many harvests.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         SECTION 8: CONCLUSION
+         Short, meaningful closing summary of the student project.
+         =================================================================== -->
+    <section id="conclusion" class="section conclusion-section">
+      <div class="container">
+        <div class="conclusion-card">
+          <p class="section-kicker">07. Conclusion</p>
+          <h2 class="section-title">Building a Smarter, Greener Future for Farming</h2>
+          <p class="conclusion-text">
+            A Continuous Soil Fertility Monitor demonstrates how simple, affordable engineering
+            tools—soil sensors, a microcontroller, and a clear web dashboard—can make everyday
+            farming more informed and sustainable. By watching moisture, temperature, pH, and
+            NPK levels over time, farmers save valuable freshwater, cut down excessive
+            fertilizer use, and protect soil health while growing stronger crops. As sensors
+            and solar-powered field devices become more accessible, continuous soil monitoring
+            will play a key role in feeding growing communities without harming the land.
+          </p>
+          <div class="conclusion-actions">
+            <a href="#dashboard" class="btn btn-primary">Explore Sample Dashboard</a>
+            <a href="#home" class="btn btn-outline">Back to Top</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       Contains project title, student project note, academic assignment
+       label, section links, and copyright notice.
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <h3 class="footer-title">Continuous Soil Fertility Monitor for Sustainable Agriculture</h3>
+        <p class="footer-meta">Student Project · Academic Assignment · First-Year Engineering</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">Home</a>
+        <a href="#introduction">Introduction</a>
+        <a href="#working-principle">Working Principle</a>
+        <a href="#parameters">Parameters</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#applications">Applications</a>
+        <a href="#conclusion">Conclusion</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Continuous Soil Fertility Monitor · Student Project. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- External JavaScript file -->
+  <script src="script.js" defer></script>
+</body>
+</html>
